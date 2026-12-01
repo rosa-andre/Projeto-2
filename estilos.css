@@ -1,0 +1,39 @@
+body {
+	background-color: pink;
+	font-family: Arial;
+}
+h1 {
+	color: darkblue;
+	font-family: Georgia;
+	text-align: center;
+}
+h2 {
+	color: darkblue;
+	font-family: Georgia;
+}
+div {
+	background-color: lightskyblue;
+	padding: 20px;
+	margin-bottom: 20px;
+}
+.destaque {
+	background-color: yellow;
+	padding: 10px;
+	margin: 25px 10px;
+}
+img {
+	width: 300px;
+}
+
+/*
+Avaliacao metacognitiva
+
+1. Desafio Tecnico
+A parte mais chata foi a classe .destaque. Queria que o paragrafo ficasse a sobressair e tive de ir testando varias margens ate achar uma que ficasse bem.
+
+2. Correcao de Sintaxe
+Enganei-me varias vezes e esquecia-me do ponto e virgula no fim das linhas do css, e uma vez nem fechei uma chaveta. Depois a pagina ficava sem metade dos estilos.
+
+3. Autoria
+Usei o src na imagem. Basicamente diz ao browser qual e o ficheiro da foto, entao tem de ter o nome certo e a extensao igual, senao a imagem nao aparece.
+*/
